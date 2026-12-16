@@ -11,4 +11,4 @@
 ## Sugerencias, Dudas y peticiones en mi Discord: prksenymor3
 ###### Codigo, notas, explicaciones y todo el contenido del repositorio esta sujeto a cambios.
 -----------------------------------------------------------------------------------
-# ***1 Pedro 4:10 : Cada uno según el don que ha recibido, minístrelo a los otros, como buenos administradores de la multiforme gracia de Dios.*** 🩵❤️🩷💜🤎🧡💛🖤🩶💚💙🤍❤️💜🤎💛💚💙🤍🧡🩵🩷
+# ***1 Pedro 4:10 : Cada uno según el don que ha recibido, minístrelo a los otros, como buenos administradores de la multiforme gracia de Dios.*** 🪽❤️
